@@ -1,1 +1,1 @@
-Welcome to the YuhanPolice wiki!
+유한대학교 VR게임앱학과 2022 캡스톤 디자인
